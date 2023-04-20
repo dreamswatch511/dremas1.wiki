@@ -1,5 +1,7 @@
 Healthcare kiosks are not new to us. Patients in large numbers already use this cloud-integrated technology to test their body vitals, like weight,  blood pressure, height, etc. 
+
 If you use the health kiosk, you do not need to visit the hospital, clinic or any healthcare centre.  The advancements in technology used to make the health kiosk by health kiosk manufacturers expand its use. 
+
 Today, patients are able to do their check-in process, measure their body weight and height, perform vision testing, and consult with a doctor online, only with the kiosk machine named a health kiosk.  This post covers detailed information on health kiosks that you should know if you want to use them. 
 
 **Features of the health kiosk**
