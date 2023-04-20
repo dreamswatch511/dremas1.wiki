@@ -4,7 +4,7 @@ If you use the health kiosk, you do not need to visit the hospital, clinic or an
 
 Today, patients are able to do their check-in process, measure their body weight and height, perform vision testing, and consult with a doctor online, only with the kiosk machine named a health kiosk.  This post covers detailed information on health kiosks that you should know if you want to use them. 
 
-**Features of the health kiosk**
+****Features of the health kiosk****
 
    *  The health kiosk has extensive features and is specially designed by [health kiosk manufacturers](https://clinicsoncloud.com/coc-kiosk/) 
      for the use of quality healthcare.
@@ -16,7 +16,7 @@ Today, patients are able to do their check-in process, measure their body weight
      There is a camera also embedded in the health kiosk. In short, it is a standalone device that is either hang on the wall or mounted on 
       the surface. 
 
-**Capabilities of the health kiosk **
+****Capabilities of the health kiosk ****
 
 There is a wide ability of health kiosk manufacturers, due to which they perform several functions. The functions performed by health kiosks are 
 * Check insurance
@@ -27,7 +27,7 @@ There is a wide ability of health kiosk manufacturers, due to which they perform
 
 There are many possibilities for a [health kiosk](https://clinicsoncloud.com/2023/04/12/what-is-an-healthatm/) which you can use it. Moreover, you can also upload media and videos to educate people to stay aware of their health.  
 
-**Reduce errors, costs, and waiting times.**
+****Reduce errors, costs, and waiting times.****
 
 Health kiosks can save you time and money both. Health kiosk manufacturers in india automate the task and eliminate manual work. It means it also reduces the paperwork and staff burden. 
  
